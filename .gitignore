@@ -1,0 +1,9 @@
+.idea/
+*.iml
+.env
+.env.*
+!.env.example
+*.exe
+/go-microservice
+*.test
+coverage.out
